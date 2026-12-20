@@ -27,7 +27,7 @@ async function addThemesToPackageJson(system) {
 
     return { 
       label: filename.replace(/(.+)\.json/, '$1'),
-      uiTheme: themeJson.type === 'light' ? 'vs-light' : 'vs-dark',
+      uiTheme: themeJson.type === 'light' ? 'vs' : 'vs-dark',
       path: `./themes/${system}/${filename}`
     };
   });
